@@ -1,5 +1,5 @@
 Welcome to the sushgit wiki!
-# Heading 1
+# How it is 
 Good
-## Heading 2
+## tell me
 Very Good
